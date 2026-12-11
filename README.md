@@ -24,3 +24,5 @@ Skrypty działają na **Pythonie 3.12**.
    ```
 
 Po zakończeniu skrypt wyświetli ścieżkę do katalogu z wynikami i wykresami. Domyślnie każde wykonanie tworzy osobny podkatalog w `uruchomienia/`.
+
+Uwaga: nie posiadam praw autorskich do upubliczniania plików audio. Pliki .wav użyte do analizy mogą być dostarczone na żądanie.
