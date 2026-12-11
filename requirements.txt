@@ -1,0 +1,9 @@
+numpy==2.3.5
+scipy==1.15.3
+pandas==2.2.3
+matplotlib==3.10.8
+soundfile==0.14.0
+emd==0.8.1
+numba==0.68.1
+joblib==1.5.3
+Pillow==13.0.0
