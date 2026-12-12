@@ -26,3 +26,5 @@ Skrypty działają na **Pythonie 3.12**.
 Po zakończeniu skrypt wyświetli ścieżkę do katalogu z wynikami i wykresami. Domyślnie każde wykonanie tworzy osobny podkatalog w `uruchomienia/`.
 
 Uwaga: nie posiadam praw autorskich do upubliczniania plików audio. Pliki .wav użyte do analizy mogą być dostarczone na żądanie.
+
+Skrypty v2/r5_05_tempo_AM.py, v2/r6_01_tony_jalowe.py, v2/r6_08_wykresy.py, v2/r6_09_tabela_zbiorcza.py to dodatkowe skrypty pomocnicze poza zakresem zasadniczego tekstu pracy.
